@@ -93,7 +93,6 @@ AUDIO_AGM += vendor.qti.hardware.AGMIPC@1.0-service
 AUDIO_AGM += vendor.qti.hardware.AGMIPC@1.0-service.rc
 AUDIO_AGM += libagm
 AUDIO_AGM += agmplay
-AUDIO_AGM += agmcap
 AUDIO_AGM += libagmmixer
 AUDIO_AGM += agmcompressplay
 AUDIO_AGM += libagm_mixer_plugin
