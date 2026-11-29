@@ -25,7 +25,9 @@ LOCAL_MODULE_OWNER := qti
 LOCAL_VENDOR_MODULE := true
 LOCAL_ARM_MODE := arm
 
+ifneq ($(BOARD_SUPPORTS_AIDL_STHAL),true)
 LOCAL_VINTF_FRAGMENTS := ../configs/common/manifest_non_qmaa.xml
+endif
 
 ifeq ($(strip $(AUDIO_FEATURE_ENABLED_LSM_HIDL)),true)
 LOCAL_VINTF_FRAGMENTS += ../configs/common/manifest_non_qmaa_extn.xml
@@ -63,7 +65,6 @@ LOCAL_CPPFLAGS += -fexceptions
 LOCAL_C_INCLUDES += \
     system/media/audio_utils/include \
     external/expat/lib \
-    vendor/qcom/opensource/core-utils/fwk-detect \
     $(call project-path-for,qcom-audio)/pal \
     $(call include-path-for, audio-effects) \
     $(LOCAL_PATH)/audio_extn \
