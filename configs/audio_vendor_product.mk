@@ -9,7 +9,6 @@ MM_AUDIO += libcapiv2svarnnvendor
 MM_AUDIO += libdsd2pcm
 MM_AUDIO += libFlacSwDec
 MM_AUDIO += libasphere
-MM_AUDIO += libqcompostprocbundle
 MM_AUDIO += libqcomvisualizer
 MM_AUDIO += libqcomvoiceprocessing
 MM_AUDIO += libshoebox
