@@ -77,7 +77,7 @@ LOCAL_SHARED_LIBRARIES := \
 LOCAL_MODULE_TAGS := optional
 
 LOCAL_MODULE_RELATIVE_PATH := soundfx
-LOCAL_MODULE:= libqcompostprocbundle
+LOCAL_MODULE:= libqcompostprocbundle_oss_test
 LOCAL_VENDOR_MODULE := true
 LOCAL_MODULE_OWNER := qti
 
