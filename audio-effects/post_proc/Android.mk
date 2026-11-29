@@ -186,7 +186,7 @@ LOCAL_SHARED_LIBRARIES := \
         libaudioutils
 
 LOCAL_MODULE_RELATIVE_PATH := soundfx
-LOCAL_MODULE:= libvolumelistener
+LOCAL_MODULE:= libvolumelistener_oss_test
 LOCAL_VENDOR_MODULE := true
 LOCAL_MODULE_OWNER := qti
 
