@@ -342,7 +342,9 @@ static void hdr_get_parameters(std::shared_ptr<AudioDevice> adev,
 
 AudioDevice::~AudioDevice() {
     audio_extn_gef_deinit(adev_);
+#ifndef AUDIO_USE_AIDL_SOUND_TRIGGER
     audio_extn_sound_trigger_deinit(adev_);
+#endif
     AudioExtn::battery_properties_listener_deinit();
     pal_deinit();
 }
@@ -1153,7 +1155,9 @@ int AudioDevice::Init(hw_device_t **device, const hw_module_t *module) {
                                     "offload_effects_bundle_hal_stop_output");
         }
     }
+#ifndef AUDIO_USE_AIDL_SOUND_TRIGGER
     audio_extn_sound_trigger_init(adev_);
+#endif
     AudioExtn::hfp_feature_init(property_get_bool("vendor.audio.feature.hfp.enable", false));
     AudioExtn::a2dp_source_feature_init(property_get_bool("vendor.audio.feature.a2dp_offload.enable", false));
 

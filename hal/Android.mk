@@ -25,7 +25,9 @@ LOCAL_MODULE_OWNER := qti
 LOCAL_VENDOR_MODULE := true
 LOCAL_ARM_MODE := arm
 
-ifneq ($(BOARD_SUPPORTS_AIDL_STHAL),true)
+ifeq ($(BOARD_SUPPORTS_AIDL_STHAL),true)
+LOCAL_CFLAGS += -DAUDIO_USE_AIDL_SOUND_TRIGGER
+else
 LOCAL_VINTF_FRAGMENTS := ../configs/common/manifest_non_qmaa.xml
 endif
 

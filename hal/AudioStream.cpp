@@ -3584,8 +3584,8 @@ int StreamOutPrimary::SetAggregateSourceMetadata(bool voice_active) {
         }
 
         if (track_count_total == 0) {
-            AHAL_ERR("total track count is 0, return without settng SourceMetadata");
-            return  -EINVAL;
+            // No BLE playback tracks need a metadata update.
+            return 0;
         }
         total_tracks.resize(track_count_total);
         btSourceMetadata.track_count = track_count_total;
